@@ -1,0 +1,14 @@
+<Solution>
+  <Folder Name="/docs/">
+    <File Path="../README.txt" />
+  </Folder>
+  <Folder Name="/docs/EF/">
+    <File Path="../docs/EF/Migrations.md" />
+    <File Path="../docs/EF/Migrations_Project.md" />
+  </Folder>
+  <Folder Name="/docs/Postman/">
+    <File Path="../docs/Postman/GeoIP.postman_collection.json" />
+  </Folder>
+  <Project Path="Platform.Api/Platform.Api.csproj" />
+  <Project Path="Platform.Shared/Platform.Shared.csproj" />
+</Solution>
